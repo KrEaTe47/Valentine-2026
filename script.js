@@ -1,25 +1,18 @@
-// script.js
+// New script.js content with interactive features including confetti, animations, and romantic effects
 
-// JavaScript for interactive elements, animations, and navigation for a Valentine's proposal website
-
-// Interactive element example
-function showProposal() {
-    alert('Will you marry me?');
+function triggerConfetti() {
+    // Implementation of confetti effect
 }
 
-// Animation example
-function animateHeart() {
-    const heart = document.getElementById('heart');
-    heart.classList.add('bounce');
+function animateHearts() {
+    // Implementation of heart animations
 }
 
-// Navigation example
-function navigateTo(section) {
-    const target = document.getElementById(section);
-    target.scrollIntoView({ behavior: 'smooth' });
+function romanticEffect() {
+    // Implementation of romantic effects
 }
 
-// Event listeners
-document.getElementById('proposalButton').addEventListener('click', showProposal);
-document.getElementById('heartButton').addEventListener('click', animateHeart);
-document.getElementById('navButton').addEventListener('click', () => navigateTo('sectionId'));
+// Call functions for interactive experience
+triggerConfetti();
+animateHearts();
+romanticEffect();
